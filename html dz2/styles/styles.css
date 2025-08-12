@@ -1,0 +1,41 @@
+/* Стилі для кнопки */
+button {
+    background-color: lightblue;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background-color: darkblue;
+    color: white;
+    transform: scale(1.1); /* Збільшення при наведенні */
+}
+
+/* Псевдоелемент ::before для заголовка */
+h1::before {
+    content: "🔥";
+    margin-right: 5px;
+}
+
+/* Псевдоелемент ::first-letter для абзацу */
+p::first-letter {
+    font-size: 2em;
+    color: red;
+    font-weight: bold;
+}
+
+/* Анімація руху для елемента */
+.animated-element {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(226, 6, 255);
+    position: relative;
+    animation: moveElement 4s infinite alternate; /* Застосування анімації */
+}
+
+/* Опис keyframes для анімації */
+@keyframes moveElement {
+    0% { left: 0px; }
+    100% { left: 200px; }
+}

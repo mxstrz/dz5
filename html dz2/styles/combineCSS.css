@@ -1,0 +1,55 @@
+h3 {
+	color:rgb(247, 0, 255);
+}
+
+/* Вибрати дочірній елемент на будь-якому рівні вкладення */
+div.main p {
+	background-color: rgb(255, 255, 255);
+	color: rgb(255, 255, 255);
+}
+
+/* Селектор для першого рівня вкладення */
+div.second-div > p{
+	background-color: rgb(0, 0, 0);
+}
+
+/* Селектор сусіднього елемента який йде наступним */
+h3 + p {
+	font-size: 20px;
+	background-color: rgb(255, 255, 255);
+}
+
+/* Селектор кількох  */
+h2, h3 {
+	padding: 20px;
+	background-color: rgb(255, 255, 255);
+	/* color: rgb(61, 9, 9); */
+}
+
+
+
+/* Селектор сусіда на одному рівні */
+h3 ~ ul {
+	font-size: 30px;
+}
+
+
+/* Пріоритетність стилів */
+#special {
+	color:coral;
+}
+
+.my-title {
+	color:aquamarine
+}
+
+
+h4	{
+	background-color: black;
+	color: white;
+	padding: 15px;
+}
+
+.my-title {
+	color:darkgoldenrod;
+}
